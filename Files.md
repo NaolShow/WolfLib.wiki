@@ -1,0 +1,20 @@
+
+***
+
+## Use of the functions of the class FILES                                                     
+
+# getAtLine(path, line)                                                     
+
+Function which returns a value string                                                      
+Exemple:                                                     
+`String textAtLine = getAtLine("C:\\Users\\LOAN\\Desktop\\WolfLib.txt", 0)`                                                     
+textAtLine = "Hello !"                                                     
+
+# writeAtLine(path, text, line)
+
+Function which writes in a text file                                                      
+Exemple:                                                     
+`writeAtLine("C:\\Users\\LOAN\\Desktop\\MyFile.txt", "Here the text!", 0)`                                                     
+Line 1 of MyFile.txt = "Here the text!"      
+
+***
