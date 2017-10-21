@@ -1,16 +1,16 @@
 
 ***
 
-## Use of the functions of the class FILES                                                     
+# Use of the functions of the class FILES                                                     
 
-# getAtLine(path, line)                                                     
+## getAtLine(path, line)                                                     
 
 Function which returns a value string                                                      
 Exemple:                                                     
 `String textAtLine = WolfLib.Files.getAtLine("C:\\Users\\LOAN\\Desktop\\WolfLib.txt", 0)`                                                     
 textAtLine = "Hello !"                                                     
 
-# writeAtLine(path, text, line)
+## writeAtLine(path, text, line)
 
 Function which writes in a text file                                                      
 Exemple:                                                     
