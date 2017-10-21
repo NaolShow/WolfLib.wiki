@@ -1,9 +1,9 @@
 
 ***
 
-## Use of the functions of the class WEB                                                     
+# Use of the functions of the class WEB                                                     
 
-# convertToEmbed(url)                                                     
+## convertToEmbed(url)                                                     
 
 Function which returns a value string                                                      
 Exemple:                                                     
@@ -15,7 +15,7 @@ Work with:
 - Twitch
 - Dailymotion
 
-# downloadString(url)
+## downloadString(url)
 
 Function which returns a value string                                                      
 Exemple:                                                     
