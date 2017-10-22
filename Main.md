@@ -1,7 +1,7 @@
 
 ***
 
-# Use of the functions of the class TEXT                                                     
+# Use of the functions of the class MAIN                                                     
 
 ## getVersion()
 
