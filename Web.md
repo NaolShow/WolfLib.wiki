@@ -14,6 +14,7 @@ Work with:
 - Youtube (and lives)
 - Twitch
 - Dailymotion
+- Vimeo
 
 ## downloadString(url)
 
