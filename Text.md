@@ -24,4 +24,18 @@ Exemple:
 `String decryptedText = WolfLib.Text.decryptFromB64("PPaXTvJytOE=", "12345678")`                                                     
 decryptedText = "Hello !"    
 
+## encryptToBinary(text)
+
+Function which returns a value string                                                      
+Exemple:                                                     
+`String encryptedText = WolfLib.Text.encryptToB64("Hello GitHub !")`                                                     
+encryptedText = "0100100001100101011011000110110001101111001000000100011101101001011101000100100001110101011000100010000000100001"      
+
+## decryptFromBinary(text)
+
+Function which returns a value string                                                      
+Exemple:                                                     
+`String decryptedText = WolfLib.Text.decryptFromB64("0100100001100101011011000110110001101111001000000100011101101001011101000100100001110101011000100010000000100001")`                                                     
+decryptedText = "Hello GitHub !"    
+
 ***
