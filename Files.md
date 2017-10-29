@@ -17,4 +17,18 @@ Exemple:
 `WolfLib.Files.writeAtLine("C:\\Users\\LOAN\\Desktop\\MyFile.txt", "Here the text!", 0)`                                                     
 Line 1 of MyFile.txt = "Here the text!"      
 
+## encryptFile(inputFile, outputFile, key)
+
+Function that encrypt a file of any extension                                                    
+Exemple:                                                     
+`WolfLib.Files.encryptFile("C:\\Users\\LOAN\\Desktop\\MyFile.exe", "C:\\Users\\LOAN\\Desktop\\MyFile ENCRYPTED.exe", "12345678")`                                                     
+MyFile ENCRYPTED.exe no longer readable
+
+## decryptFile(inputFile, outputFile, key)
+
+Function that encrypt a file of any extension                                                    
+Exemple:                                                     
+`WolfLib.Files.encryptFile("C:\\Users\\LOAN\\Desktop\\MyFile ENCRYPTED.exe", "C:\\Users\\LOAN\\Desktop\\MyFile DECRYPTED.exe", "12345678")`                                                     
+MyFile DECRYPTED.exe is now readable
+
 ***
