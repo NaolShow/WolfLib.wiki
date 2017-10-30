@@ -28,7 +28,7 @@ MyFile ENCRYPTED.exe no longer readable
 
 Function that encrypt a file of any extension                                                    
 Exemple:                                                     
-`WolfLib.Files.encryptFile("C:\\Users\\LOAN\\Desktop\\MyFile ENCRYPTED.exe", "C:\\Users\\LOAN\\Desktop\\MyFile DECRYPTED.exe", "12345678")`                                                     
+`WolfLib.Files.decryptFile("C:\\Users\\LOAN\\Desktop\\MyFile ENCRYPTED.exe", "C:\\Users\\LOAN\\Desktop\\MyFile DECRYPTED.exe", "12345678")`                                                     
 MyFile DECRYPTED.exe is now readable
 
 ***
