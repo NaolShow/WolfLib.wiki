@@ -14,22 +14,22 @@ macAddress = "???????????????????????"
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String macAddress = WolfLib.Hardware.getProcessorId()`                                                     
-macAddress = "???????????????????????"      
+`String processorID = WolfLib.Hardware.getProcessorId()`                                                     
+processorID = "???????????????????????"      
 
 ## getHDDSerialNumber()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String macAddress = WolfLib.Hardware.getHDDSerialNumber()`                                                     
-macAddress = "???????????????????????"      
+`String HDDSerialNumber = WolfLib.Hardware.getHDDSerialNumber()`                                                     
+HDDSerialNumber = "???????????????????????"      
 
 ## getBoardMaker()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String macAddress = WolfLib.Hardware.getBoardMaker()`                                                     
-macAddress = "???????????????????????"      
+`String getBoardMaker = WolfLib.Hardware.getBoardMaker()`                                                     
+getBoardMaker = "???????????????????????"      
 
 ***
    
