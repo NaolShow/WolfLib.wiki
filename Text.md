@@ -38,4 +38,11 @@ Exemple:
 `String decryptedText = WolfLib.Text.decryptFromB64("0100100001100101011011000110110001101111001000000100011101101001011101000100100001110101011000100010000000100001")`                                                     
 decryptedText = "Hello GitHub !"    
 
+## getRandomString(length)
+
+Function which returns a value string                                                      
+Exemple:                                                     
+`String randomString = WolfLib.Text.getRandomString(16)`                                                     
+randomString = "Gy7Qa2bp9QwerGpm"    
+
 ***
