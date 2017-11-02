@@ -26,9 +26,23 @@ MyFile ENCRYPTED.exe no longer readable
 
 ## decryptFile(inputFile, outputFile, key)
 
-Function that encrypt a file of any extension                                                    
+Function that decrypt a file of any extension                                                    
 Exemple:                                                     
 `WolfLib.Files.decryptFile("C:\\Users\\LOAN\\Desktop\\MyFile ENCRYPTED.exe", "C:\\Users\\LOAN\\Desktop\\MyFile DECRYPTED.exe", "12345678")`                                                     
 MyFile DECRYPTED.exe is now readable
+
+## encryptFolder(inputFolder, outputFolder, key)
+
+Function that encrypt a folder (encryptFile all files)                                                    
+Exemple:                                                     
+`WolfLib.Files.encryptFile("C:\\Users\\LOAN\\Files", "C:\\Users\\LOAN\\Files-Encrypted", "12345678")`                                                     
+All files are no longer readable
+
+## decryptFolder(inputFile, outputFile, key)
+
+Function that decrypt a folder (decryptFile all files)                                                 
+Exemple:                                                     
+`WolfLib.Files.decryptFile("C:\\Users\\LOAN\\Files-Encrypted", "C:\\Users\\LOAN\\Files-Decrypted", "12345678")`                                                     
+All files are now readable
 
 ***
