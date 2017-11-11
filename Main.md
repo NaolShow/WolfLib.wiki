@@ -3,18 +3,18 @@
 
 # Use of the functions of the class MAIN                                                     
 
-## getVersion()
+## GetVersion()
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String version = WolfLib.Main.getVersion()`                                                     
+`String version = WolfLib.Main.GetVersion()`                                                     
 version = "*.*.*" Ex: 1.0.3      
 
-## getLastedVersion()
+## GetLastedVersion()
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String lastedVersion = WolfLib.Main.getLastedVersion()`                                                     
+`String lastedVersion = WolfLib.Main.GetLastedVersion()`                                                     
 lastedVersion = "*.*.*" Ex: 1.0.3        
 
 ***
