@@ -3,33 +3,40 @@
 
 # Use of the functions of the class HARDWARE                                                     
 
-## getMacAddress()                                                    
+## GetMacAddress()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String macAddress = WolfLib.Hardware.getMacAddress()`                                                     
+`String macAddress = WolfLib.Hardware.GetMacAddress()`                                                     
 macAddress = "???????????????????????"       
 
-## getProcessorId()                                                    
+## GetProcessorId()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String processorID = WolfLib.Hardware.getProcessorId()`                                                     
+`String processorID = WolfLib.Hardware.GetProcessorId()`                                                     
 processorID = "???????????????????????"      
 
-## getHDDSerialNumber()                                                    
+## GetHDDSerialNumber()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String HDDSerialNumber = WolfLib.Hardware.getHDDSerialNumber()`                                                     
+`String HDDSerialNumber = WolfLib.Hardware.GetHDDSerialNumber()`                                                     
 HDDSerialNumber = "???????????????????????"      
 
-## getBoardMaker()                                                    
+## GetBoardMaker()                                                    
 
 Function which returns a value string                                                      
 Exemple:                                                     
-`String getBoardMaker = WolfLib.Hardware.getBoardMaker()`                                                     
+`String getBoardMaker = WolfLib.Hardware.GetBoardMaker()`                                                     
 getBoardMaker = "MSI"      
+
+## GetRAM()                                                    
+
+Function which returns a value double                                                      
+Exemple:                                                     
+`String getRam = WolfLib.Hardware.GetRAM()`                                                     
+getRam = 8.00   
 
 ***
    
