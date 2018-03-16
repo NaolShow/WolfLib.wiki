@@ -59,4 +59,24 @@ Exemple:
 `WolfLib.Files.DecryptFolder("C:\\Users\\LOAN\\Files-Encrypted", "C:\\Users\\LOAN\\Files-Decrypted", "12345678")`                                                     
 All files are now readable
 
+## GetValue(path, valueName)
+
+Function that get value from the name                                              
+Exemple:                                                     
+`MessageBox.Show(WolfLib.Files.GetValue("C:\\Users\\LOAN\\MyFile.txt", "my_value"))`                                                                                               
+MyFile.txt content:                                          
+`my_value: Hello ToWolf!`                                          
+Return:                                          
+`Hello ToWolf!`                                          
+
+## SetValue(path, valueName, valueReplacement)                                          
+                                          
+Function that set value from the name                                                                                        
+Exemple:                                                                                               
+`WolfLib.Files.GetValue("C:\\Users\\LOAN\\MyFile.txt", "my_value", "Hello Loan!"))`                                                                                               
+MyFile.txt content:                                          
+`my_value: Hello ToWolf!`                                          
+MyFile.txt after:                                          
+`Hello Loan!`                                          
+                                          
 ***
