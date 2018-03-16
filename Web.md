@@ -10,11 +10,12 @@ Exemple:
 `String embedURL = WolfLib.Web.ConvertToEmbed("https://www.youtube.com/watch?v=Q3zifsTPy7A")`                                                     
 embedURL = "https://www.youtube.com/embed/Q3zifsTPy7A"                                                     
 
-Work with:
-- Youtube (and lives)
-- Twitch
-- Dailymotion
-- Vimeo
+Work with:                                             
+- Youtube (and lives)                                             
+- Twitch                                             
+- Dailymotion                                             
+- Vimeo                                             
+- DropBox                                                                                          
 
 ## DownloadString(url)
 
