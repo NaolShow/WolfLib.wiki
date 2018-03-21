@@ -1,33 +1,48 @@
 
 ***
 
-# Use of the functions of the class WEB                                                     
+**ConvertToEmbed**                                                 
 
-## ConvertToEmbed(url)                                                     
+        public static void Example()
+        {
+            // Convert to embed
+            /**
+             *  Work with:
+             *  - Youtube (Videos and lives)
+             *  - Twitch
+             *  - Daylimotion
+             *  - Vimeo
+             *  - DropBox
+             **/
+            MessageBox.Show(WolfLib.Web.ConvertToEmbed("https://www.youtube.com/watch?v=PWKu41j6Pt0"));
+        }
 
-Function which returns a value string                                                      
-Exemple:                                                     
-`String embedURL = WolfLib.Web.ConvertToEmbed("https://www.youtube.com/watch?v=Q3zifsTPy7A")`                                                     
-embedURL = "https://www.youtube.com/embed/Q3zifsTPy7A"                                                     
+**DownloadString**
 
-Work with:                                             
-- Youtube (and lives)                                             
-- Twitch                                             
-- Dailymotion                                             
-- Vimeo                                             
-- DropBox                                                                                          
+        public static void Example()
+        {
+            // Download string
+            MessageBox.Show(WolfLib.Web.DownloadString("https://dl.dropboxusercontent.com/s/c3w0mfd8x0d0coj/Hello.txt?dl=0"));
+        }
 
-## DownloadString(url)
+**SendMail**
 
-Function which returns a value string                                                      
-Exemple:                                                     
-`String stringFile = WolfLib.Web.DownloadString("https://dl.dropboxusercontent.com/s/c3w0mfd8x0d0coj/Hello.txt?dl=0")`                                                     
-stringFile = "YES !"  
-
-## SendMail(SMTP, portDefault587, senderEmail, senderPassword, destination, subject, mailText)
-
-Function which send a mail                                                      
-Exemple:                                                     
-`SendMail("smtp.live.com", 587, "senderEmail@outlook.fr", "senderPassword7", "destination@outlook.fr", "Hello!", "Here my text :p")`                                                            
+        public static void Example()
+        {
+            // Send mail
+            /**
+             * SMTP:
+             * 
+             * Yahoo: mail.yahoo.com
+             * Wanadoo: smtp.wanadoo.fr
+             * Outlook.com (former Hotmail): smtp.live.com
+             * Orange: smtp.orange.fr
+             * LaPoste: smtp.laposte.fr
+             * Gmail: smtp.gmail.com
+             * Free: smtp.free.fr
+             * Bouygtel: smtp.bouygtel.fr
+             **/
+            WolfLib.Web.SendMail("smtp.live.com", 587, "sendermail@outlook.fr", "password", "destinationmail@gmail.com", "Subject", "This is\nThe mail text.");
+        }
 
 ***
