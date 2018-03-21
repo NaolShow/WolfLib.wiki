@@ -1,42 +1,25 @@
 
 ***
 
-# Use of the functions of the class HARDWARE                                                     
+**GetMacAdress / GetProcessorId / GetHDDSerialNumber / GetBoardMaker / GetRAM**
 
-## GetMacAddress()                                                    
+        public static void Example()
+        {
+            // Get mac adress
+            MessageBox.Show(WolfLib.Hardware.GetMACAddress());
 
-Function which returns a value string                                                      
-Exemple:                                                     
-`String macAddress = WolfLib.Hardware.GetMacAddress()`                                                     
-macAddress = "???????????????????????"       
+            // Get processor id
+            MessageBox.Show(WolfLib.Hardware.GetProcessorId());
 
-## GetProcessorId()                                                    
+            // Get hdd serial number
+            MessageBox.Show(WolfLib.Hardware.GetHDDSerialNumber());
 
-Function which returns a value string                                                      
-Exemple:                                                     
-`String processorID = WolfLib.Hardware.GetProcessorId()`                                                     
-processorID = "???????????????????????"      
+            // Get board maker
+            MessageBox.Show(WolfLib.Hardware.GetBoardMaker());
 
-## GetHDDSerialNumber()                                                    
-
-Function which returns a value string                                                      
-Exemple:                                                     
-`String HDDSerialNumber = WolfLib.Hardware.GetHDDSerialNumber()`                                                     
-HDDSerialNumber = "???????????????????????"      
-
-## GetBoardMaker()                                                    
-
-Function which returns a value string                                                      
-Exemple:                                                     
-`String getBoardMaker = WolfLib.Hardware.GetBoardMaker()`                                                     
-getBoardMaker = "MSI"      
-
-## GetRAM()                                                    
-
-Function which returns a value double                                                      
-Exemple:                                                     
-`String getRam = WolfLib.Hardware.GetRAM()`                                                     
-getRam = 8.00   
+            // Get ram
+            MessageBox.Show(WolfLib.Hardware.GetRAM().ToString()); // Return double
+        }
 
 ***
    
