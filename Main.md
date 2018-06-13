@@ -1,7 +1,7 @@
 
 ***
 
-**GetVersion / GetLastedVersion**
+### GetVersion / GetLastedVersion
 
         public static void Example()
         {
