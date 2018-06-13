@@ -1,7 +1,7 @@
 
 ***
 
-**EncryptToMD5 / EncryptToB64 / EncryptToBinary**
+### EncryptToMD5 / EncryptToB64 / EncryptToBinary
 
         public static void Example()
         {
@@ -15,7 +15,7 @@
             MessageBox.Show(WolfLib.Text.EncryptToBinary("WolfLib, C# library"));
         }
 
-**DecryptFromMD5 / DecryptFromB64 / DecryptFromBinary**
+### DecryptFromMD5 / DecryptFromB64 / DecryptFromBinary
 
         public static void Example()
         {
@@ -28,7 +28,7 @@
             MessageBox.Show(WolfLib.Text.DecryptFromBinary("01010111011011110110110001100110010011000110100101100010001011000010000001000011001000110010000001101100011010010110001001110010011000010111001001111001"));
         }
 
-**GetRandomString**
+### GetRandomString
 
         public static void Example()
         {
