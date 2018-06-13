@@ -1,7 +1,7 @@
 
 ***
 
-**ConvertToEmbed**                                                 
+### ConvertToEmbed                                            
 
         public static void Example()
         {
@@ -17,7 +17,7 @@
             MessageBox.Show(WolfLib.Web.ConvertToEmbed("https://www.youtube.com/watch?v=PWKu41j6Pt0"));
         }
 
-**DownloadString**
+### DownloadString
 
         public static void Example()
         {
@@ -25,7 +25,7 @@
             MessageBox.Show(WolfLib.Web.DownloadString("https://dl.dropboxusercontent.com/s/c3w0mfd8x0d0coj/Hello.txt?dl=0"));
         }
 
-**SendMail**
+### SendMail
 
         public static void Example()
         {
