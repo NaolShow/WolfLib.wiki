@@ -1,11 +1,11 @@
 
 ***
 
-### GetMacAdress / GetProcessorId / GetHDDSerialNumber / GetBoardMaker / GetRAM
+### GetMacAddress / GetProcessorId / GetHDDSerialNumber / GetBoardMaker / GetRAM
 
         public static void Example()
         {
-            // Get mac adress
+            // Get mac address
             MessageBox.Show(WolfLib.Hardware.GetMACAddress());
 
             // Get processor id
