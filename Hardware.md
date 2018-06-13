@@ -1,7 +1,7 @@
 
 ***
 
-**GetMacAdress / GetProcessorId / GetHDDSerialNumber / GetBoardMaker / GetRAM**
+### GetMacAdress / GetProcessorId / GetHDDSerialNumber / GetBoardMaker / GetRAM
 
         public static void Example()
         {
